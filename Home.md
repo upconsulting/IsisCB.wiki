@@ -2,6 +2,12 @@ Welcome to the IsisCB wiki!
 
 Data Transfer
 -------------
+Set up database:
+```shell
+python manage.py migrate auth
+python manage.py migrate
+```
+
 To populate the database from FM XML:
 
 ```shell
