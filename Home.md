@@ -1,5 +1,7 @@
 Welcome to the IsisCB wiki!
 
+[Instructions for alpha testers](https://github.com/upconsulting/IsisCB/wiki/Alpha-Testing)
+
 Data Transfer
 -------------
 Set up database:
