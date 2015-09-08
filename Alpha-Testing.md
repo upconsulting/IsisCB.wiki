@@ -1,0 +1,31 @@
+This document describes what should be tested in the first (alpha) testing phase.
+
+## Check Data Quality
+
+One of the first things that need to be tested is if the data was correctly imported from the FileMaker (FM) database. To do this, please select random (citation and authority) entries from the original FileMaker database and compare them to entries in the new web application. Please test both the GUI interface (found at /isis) as well as the REST interface (found at /rest). 
+
+For each entry pay attention to the following questions:
+
+- Is all the information displayed in FileMaker also being displayed in the new web application?
+- Is the information displayed in the same way (e.g. are authors displayed in the same order)?
+
+If you find an entry that seems to have issues, please note the id of the entry (you can find the id in the URL) or simply its URL and describe what the issue is (e.g. "authors in FM db are X, Y, Z, but are listed as A, Y, Z in new web application"). If you find that an issue appears across several or all entries, please note a few of the entries that the issue appears in and if you see a pattern describe the pattern (e.g. "all entries that have only one author").
+
+## Test Search
+
+Search functionality is only useful if it allows users to quickly find what they are looking for. Please test the search as follows:
+- Select entries from the FM database
+- Try to find those entries in the new web application using the implemented search functionality
+
+If you can't find a certain entry or have trouble finding it, please write down:
+- What entry you were trying to find, 
+- what you did to find it, 
+- what you expected the application to do/present you with, 
+- and what happened instead.
+
+## Usability Tests
+
+Another important thing we need to pay attention to and watch is the usability of the application. When you use the GUI web application, please note anything that seems odd to you or doesn't feel intuitiv. For example, if a button is too small or in a place that doesn't make sense to you please write that down.
+
+If you know how to program, it would also be great if you would use query the database using the REST interface, and provide us with feedback about its ease of use.
+
