@@ -1,4 +1,4 @@
-This document describes what should be tested in the first (alpha) testing phase.
+This document describes what should be tested in the first (alpha) testing phase. Please test in different current browsers (e.g. Firefox, Chrome, Safari).
 
 * Main application frontend: http://isiscb-develop.aplacecalledup.com
 * REST interface: http://isiscb-develop.aplacecalledup.com/rest/
@@ -29,9 +29,30 @@ If you can't find a certain entry or have trouble finding it, please write down:
 - what you expected the application to do/present you with, 
 - and what happened instead.
 
+Currently the following fields are indexed and searched in.
+
+Citation:
+- title
+- description
+- abstract
+- edition details
+- physical details
+- value field of attributes
+- name of related authorities (e.g. author, conbributor, etc.)
+
+Authority:
+- name 
+- description
+- value field of attributes
+
+**Note (8 September):** *We are aware that there is a bug when filtering search results using a facet. If the user is not on the first page of the results, the user might see a 404 error.*
+
 ## Usability Tests
 
 Another important thing we need to pay attention to and watch is the usability of the application. When you use the GUI web application, please note anything that seems odd to you or doesn't feel intuitive. For example, if a button is too small or in a place that doesn't make sense to you please write that down.
 
 If you know how to program, it would also be great if you would use query the database using the REST interface (see link above), and provide us with feedback about its ease of use.
 
+## Performance
+
+If you encounter very slow response times please let us know. If you have a fast internet connection, the web application should respond very quickly. If certain page loads take an (unacceptable) long time or if the whole application responds slowly it might be a sign of a more severe issue.
