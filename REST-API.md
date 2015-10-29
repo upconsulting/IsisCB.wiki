@@ -1,1 +1,1 @@
-The IsisCB application provides a REST API for interacting with bibliographic records. The REST endpoint is located at ``/rest/``. For staging, this is [](http://isiscb-staging.elasticbeanstalk.com/rest).
+The IsisCB application provides a REST API for interacting with bibliographic records. The REST endpoint is located at ``/rest/``. For staging, this is [http://isiscb-staging.elasticbeanstalk.com/rest/](http://isiscb-staging.elasticbeanstalk.com/rest/).
